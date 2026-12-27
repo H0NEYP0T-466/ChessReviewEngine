@@ -1,4 +1,6 @@
-# ChessReviewEngine
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="ChessReviewEngine — Stockfish-powered move-by-move analysis">
+</h1>
 
 <p align="center">
 
